@@ -1,0 +1,21 @@
+{
+  "name": "blogging",
+  "main": "./dist/_worker.js/index.js",
+  "compatibility_date": "2025-11-05",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "routes": [
+    {
+      "pattern": "pise.blog",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

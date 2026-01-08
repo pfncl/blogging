@@ -1,0 +1,9 @@
+# About
+This is the demo site for [Blogging](https://github.com/pfncl/blogging).
+
+::github{repo="saicaca/blogging"}
+
+> ### Sources of images used in this site
+> - [Unsplash](https://unsplash.com/)
+> - [Blogging](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
+> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
